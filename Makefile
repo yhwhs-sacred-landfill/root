@@ -8,3 +8,7 @@ export PORTS_SOURCE PORTS_CACHE PREFIX DESTDIR GIT_ROOT
 .PHONY: install develop uninstall clean
 install develop uninstall clean:
 	+@$(IX_SRC)bin/core "$@"
+
+
+.PHONY: db
+db: ; @cat -- README.md
